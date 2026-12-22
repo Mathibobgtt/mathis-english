@@ -495,3 +495,79 @@ F({id:"petits-mots", cat:"Les mots clés", em:"💬", title:"Les petits mots qui
   {t:"words", items:[["actually","en fait (≠ actuellement)"],["basically","en gros"],["anyway","bref, bon (pour changer de sujet)"],["stuff","des trucs, des affaires (jamais de -s)"],["the thing is…","le truc, c'est que…"],["pretty + adjectif","plutôt (pretty good, pretty expensive)"],["kind of / sort of","un peu, genre"],["like","genre (à l'oral)"],["literally","carrément"],["by the way","au fait"],["I mean…","je veux dire…"],["you know…","tu vois…"]]},
   {t:"tip", label:"Attention", x:"N'en mets pas dans chaque phrase : 1 ou 2 par réponse, c'est parfait. Et à l'écrit formel (e-mail pro), on les évite."}
 ]});
+
+/* ---------- Poser des questions ---------- */
+F({id:"machine-questions", cat:"Poser des questions", em:"❓", title:"La machine à questions", sub:"Do, does, did, is, was, can, have… : la formule unique", keys:"question do does did is are was were can will have it interrogatif", blocks:[
+  {t:"p", x:"En anglais, une question se construit presque toujours de la même façon. Il faut juste choisir le bon **auxiliaire** (le petit verbe qui « porte » la question)."},
+  {t:"formula", parts:[["(Where)","mot interrogatif"],["does","auxiliaire",1],["she","sujet"],["live","verbe nu",1],["?",""]]},
+  {t:"h", x:"Étape 1 : quel auxiliaire ?"},
+  {t:"table", head:["Situation","Auxiliaire","Exemple","Traduction"], rows:[
+    ["présent, avec I / you / we / they","**do**","**Do** you like it?","Ça te plaît ?"],
+    ["présent, avec he / she / **it**","**does**","**Does** it hurt?","Ça fait mal ?"],
+    ["passé (tout le monde)","**did**","**Did** it work?","Ça a marché ?"],
+    ["avec un adjectif, un lieu, -ing (verbe *be*)","**is / are**","**Is** it far?","C'est loin ?"],
+    ["*be* au passé","**was / were**","**Was** it good?","C'était bien ?"],
+    ["modal","**can / could / will / would / should**","**Can** I pay by card?","Je peux payer par carte ?"],
+    ["present perfect","**have / has**","**Have** you ever been…?","Es-tu déjà allé… ?"]]},
+  {t:"h", x:"Étape 2 : le verbe redevient nu"},
+  {t:"p", x:"Avec *do / does / did*, c'est l'auxiliaire qui porte le temps et le -s. Le verbe principal reste **nu**."},
+  {t:"table", head:["Phrase","Question"], rows:[["She **works** here.","**Does** she **work** here?"],["It **works**.","**Does** it **work**?"],["You **went** out.","**Did** you **go** out?"],["It **worked**.","**Did** it **work**?"]]},
+  {t:"tip", label:"Pourquoi « does it » ?", x:"*it* est une 3e personne du singulier, exactement comme *he* et *she*. Donc *it* prend **does** au présent : *Does it hurt?* se construit comme *Does she work?*. Au passé, plus de différence : **did** pour tout le monde (*Did you…? Did she…? Did it…?*)."},
+  {t:"h", x:"Le cas spécial : be"},
+  {t:"p", x:"Avec *be* (am, is, are, was, were), **pas de do** : on inverse simplement le sujet et le verbe."},
+  {t:"trap", bad:"Does it is far?", good:"Is it far?"},
+  {t:"trap", bad:"Did it was good?", good:"Was it good?"},
+  {t:"h", x:"Les pièges classiques"},
+  {t:"trap", bad:"Does she works here?", good:"Does she work here?"},
+  {t:"trap", bad:"Did you went out?", good:"Did you go out?"},
+  {t:"trap", bad:"Where you live?", good:"Where do you live?"},
+  {t:"trap", bad:"Do you can help me?", good:"Can you help me?", note:"Avec un modal, pas de *do*."},
+  {t:"h", x:"Les réponses courtes"},
+  {t:"p", x:"On reprend l'auxiliaire de la question : *Do you…? — Yes, I **do**.* · *Does it…? — No, it **doesn't**.* · *Did you…? — Yes, I **did**.* · *Is it…? — No, it **isn't**.* · *Can you…? — Yes, I **can**.*"},
+  {t:"h", x:"Le « …, non ? » anglais (question tags)"},
+  {t:"p", x:"On reprend l'auxiliaire en l'inversant : *It's cold, **isn't it**?* · *You live here, **don't you**?* · *It works, **doesn't it**?* · *You called her, **didn't you**?*"}
+]});
+F({id:"mots-interrogatifs", cat:"Poser des questions", em:"🔍", title:"Les mots interrogatifs", sub:"where, what, when, who, why, how, which, whose, how much…", keys:"where what when who why how which whose how much how many how long how often", blocks:[
+  {t:"table", head:["Mot","Sens","Exemple"], rows:[
+    ["where","où","**Where** do you live?"],["what","quoi, que, quel","**What** do you do?"],["when","quand","**When** does it close?"],["who","qui","**Who** is that?"],
+    ["why","pourquoi","**Why** are you late?"],["how","comment","**How** do you say…?"],["which","lequel, quel (choix)","**Which** one do you want?"],["whose","à qui","**Whose** phone is this?"],
+    ["what time","à quelle heure","**What time** is it?"],["how much","combien (prix, indénombrable)","**How much** is it?"],["how many","combien (dénombrable)","**How many** people?"],["how long","combien de temps","**How long** does it take?"],
+    ["how often","tous les combien","**How often** do you train?"],["how far","à quelle distance","**How far** is the beach?"],["how old","quel âge","**How old** are you?"]]},
+  {t:"p", x:"Ensuite, c'est la même machine : **mot interrogatif + auxiliaire + sujet + verbe nu**. *Where **did** you **go**? How long **does** it **take**? Why **are** you late?*"},
+  {t:"tip", label:"Quand who / what est le sujet", x:"Pas d'auxiliaire : ***Who called** you?* (qui t'a appelé ?) · ***What happened**?* (qu'est-ce qui s'est passé ?). Comparé à ***Who did** you **call**?* (qui as-tu appelé ?)."},
+  {t:"trap", bad:"How long time do you stay?", good:"How long are you staying?"},
+  {t:"trap", bad:"How much people?", good:"How many people?"}
+]});
+
+/* ---------- Voyage en famille ---------- */
+F({id:"resto-kit", cat:"Voyage en famille", em:"🍽️", title:"Au restaurant : le kit complet", sub:"réserver, commander pour 6, la cuisson, les allergies, payer", keys:"restaurant table commander cuisson rare medium well done saignant bien cuit addition bill pourboire tip allergie", blocks:[
+  {t:"h", x:"1. Arriver et réserver"},
+  {t:"words", items:[["A table for six, please.","Une table pour six, s'il vous plaît."],["I'd like to book a table for six people tonight at eight.","Je voudrais réserver une table pour six ce soir à 20 h."],["We have a reservation under the name Bougeant.","On a réservé au nom de Bougeant."],["Inside or outside? — Inside, please.","Dedans ou dehors ? — Dedans."],["Do you have a menu in English?","Vous avez une carte en anglais ?"]]},
+  {t:"h", x:"2. Commander pour tout le monde"},
+  {t:"p", x:"La formule magique : **I'll have…** (je prends) et **… will have / would like…** pour les autres."},
+  {t:"ex", en:"To start, we'll have two goulash soups to share.", fr:"En entrée, on prend deux soupes goulash à partager."},
+  {t:"ex", en:"I'll have the burger. My parents will have the salad. My grandparents would like the fish.", fr:"Je prends le burger. Mes parents la salade. Mes grands-parents voudraient le poisson."},
+  {t:"trap", bad:"Me, I take the burger.", good:"I'll have the burger."},
+  {t:"trap", bad:"My grandparents want to fish.", good:"My grandparents would like the fish.", note:"*to fish* = pêcher 🎣 !"},
+  {t:"h", x:"3. La cuisson de la viande"},
+  {t:"p", x:"Le serveur demande : ***How would you like your steak?*** (Quelle cuisson ?)"},
+  {t:"table", head:["Français","Anglais","À l'intérieur"], rows:[["bleu","**blue** / very rare","presque cru"],["saignant","**rare**","rouge"],["à point","**medium-rare**","rose foncé (le plus courant en France)"],["à point / cuit","**medium**","rose clair"],["bien cuit","**well done**","plus du tout rose"]]},
+  {t:"tip", label:"Attention", x:"Un « à point » français correspond plutôt à **medium-rare**. Si tu dis *medium*, ce sera un peu plus cuit."},
+  {t:"h", x:"4. Questions et allergies"},
+  {t:"words", items:[["What do you recommend?","Qu'est-ce que vous conseillez ?"],["What's in it?","Qu'est-ce qu'il y a dedans ?"],["Is it spicy?","C'est épicé ?"],["My mum is allergic to nuts.","Ma mère est allergique aux fruits à coque."],["Is there pork in it?","Il y a du porc ?"],["Can you make it without onions?","Sans oignons, c'est possible ?"],["Still or sparkling? — Still, please.","Plate ou gazeuse ? — Plate."],["Could we have a jug of tap water?","Une carafe d'eau, s'il vous plaît ?"]]},
+  {t:"h", x:"5. Payer"},
+  {t:"words", items:[["Could we have the bill, please?","L'addition, s'il vous plaît ?"],["Can I pay by card?","Je peux payer par carte ?"],["Is service included?","Le service est compris ?"],["How much is it altogether?","Ça fait combien en tout ?"],["It's on me.","C'est moi qui paie."],["Keep the change.","Gardez la monnaie."],["I think there's a mistake on the bill.","Je crois qu'il y a une erreur."],["Thank you, it was delicious!","Merci, c'était délicieux !"]]},
+  {t:"tip", label:"En Hongrie", x:"On paie en **forints (HUF)**. Beaucoup de restaurants ajoutent déjà des **frais de service** (*service charge*) sur l'addition : regarde avant de laisser un pourboire, et demande *Is service included?* en cas de doute."}
+]});
+F({id:"voyage-kit", cat:"Voyage en famille", em:"🧳", title:"Hôtel, visites, trains : le kit voyage", sub:"check-in, billets, réductions, quais, demander de l'aide, traduire", keys:"hotel check-in billets tickets train platform quai discount réduction visite parlement taxi traduire", blocks:[
+  {t:"h", x:"À l'hôtel ou à l'appart"},
+  {t:"words", items:[["We have a booking for three double rooms.","On a réservé trois chambres doubles."],["Is breakfast included?","Le petit-déj est compris ?"],["What time is check-out?","À quelle heure on doit partir ?"],["Can we leave our luggage here?","On peut laisser nos bagages ?"],["What's the Wi-Fi password?","Le code du Wi-Fi ?"],["The heating doesn't work.","Le chauffage ne marche pas."],["Can you call us a taxi for six people?","Vous pouvez appeler un taxi pour six ?"]]},
+  {t:"h", x:"Visites"},
+  {t:"words", items:[["Six tickets for the Parliament tour, please.","Six billets pour la visite du Parlement."],["Is there a tour in French?","Il y a une visite en français ?"],["Is there a discount for seniors / over-65s?","Il y a une réduction seniors ?"],["Is there a family ticket?","Il y a un billet famille ?"],["How long does the tour take?","La visite dure combien de temps ?"],["Can we take photos inside?","On peut prendre des photos dedans ?"]]},
+  {t:"h", x:"Trains (Budapest → Vienne → Prague)"},
+  {t:"words", items:[["Six one-way tickets to Vienna, please.","Six allers simples pour Vienne."],["Do we need to book seats?","Il faut réserver les places ?"],["Which platform is the train to Prague?","Le train pour Prague, c'est quel quai ?"],["Is this the train to Vienna?","C'est bien le train pour Vienne ?"],["Excuse me, I think you're in our seats.","Pardon, je crois que vous êtes à nos places."]]},
+  {t:"h", x:"Servir d'interprète"},
+  {t:"words", items:[["Sorry, my parents don't speak English. I'll translate.","Désolé, mes parents ne parlent pas anglais, je traduis."],["My mum is asking if…","Ma mère demande si…"],["My dad says thank you.","Mon père vous remercie."],["They'd like to know…","Ils aimeraient savoir…"]]},
+  {t:"trap", bad:"My mother asks if is it open.", good:"My mum is asking if it's open.", note:"Après *if*, l'ordre est normal : *if it is*."},
+  {t:"tip", label:"Le réflexe", x:"Tu ne comprends pas ? ***Sorry, could you say that again more slowly?*** Personne ne t'en voudra, c'est même très poli."}
+]});
